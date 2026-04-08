@@ -20,6 +20,7 @@ function Navbar() {
       <div className="nav-links">
         <Link to="/">Home</Link>
         <Link to="/about">About</Link>
+        <Link to="/navigation">Map</Link>
         {!token ? (
           <>
             <Link to="/login">Login</Link>

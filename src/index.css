@@ -719,3 +719,181 @@ body {
   color: #888;
   margin-top: 20px;
 }
+
+/* MAP NAVIGATION UI */
+.map-page-container {
+  display: flex;
+  height: calc(100vh - 91px); /* Viewport height minus navbar */
+  background: #fdfbfb;
+}
+
+.map-sidebar {
+  width: 320px;
+  background: white;
+  box-shadow: 2px 0 15px rgba(0,0,0,0.05);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  overflow-y: auto;
+}
+
+.map-sidebar h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sidebar-subtitle {
+  color: #888;
+  margin-top: 5px;
+  margin-bottom: 30px;
+  font-size: 0.95rem;
+}
+
+.city-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.city-filter-btn {
+  background: #fff;
+  border: 2px solid #eee;
+  padding: 15px 20px;
+  border-radius: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.city-filter-btn:hover {
+  border-color: #feb47b;
+  transform: translateX(5px);
+}
+
+.city-filter-btn.active {
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  border-color: transparent;
+  color: white;
+  box-shadow: 0 5px 15px rgba(255, 126, 95, 0.3);
+}
+
+.city-filter-btn.active .city-name {
+  font-weight: 700;
+}
+
+.sidebar-stats {
+  margin-top: auto;
+}
+
+.stat-card {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid #eee;
+}
+
+.stat-card h3 {
+  font-size: 2.5rem;
+  margin: 0;
+  color: #ff7e5f;
+}
+
+.stat-card p {
+  margin: 5px 0 0;
+  color: #666;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.map-view-container {
+  flex: 1;
+  position: relative;
+}
+
+/* LEAFLET OVERRIDES */
+.leaflet-container {
+  font-family: inherit !important;
+}
+
+.premium-popup .leaflet-popup-content-wrapper {
+  padding: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.premium-popup .leaflet-popup-content {
+  margin: 0;
+  width: 250px !important;
+}
+
+.popup-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.popup-image {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.popup-info {
+  padding: 15px;
+}
+
+.popup-info h4 {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.popup-info .badge {
+  font-size: 0.7rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: white;
+  font-weight: 700;
+}
+
+.popup-info .badge.hotels { background: #008cff; }
+.popup-info .badge.food { background: #cb202d; }
+.popup-info .badge.hostels { background: #10b981; }
+.popup-info .badge.attractions { background: #8b5cf6; }
+.popup-info .badge.nature { background: #f59e0b; }
+
+.direction-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: #f0f0f0;
+  color: #333;
+  padding: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 15px;
+  transition: all 0.2s;
+  box-sizing: border-box;
+}
+
+.direction-btn:hover {
+  background: #e0e0e0;
+}
+
+/* Hide default leaflet-routing-machine instructions box to keep UI clean */
+.leaflet-routing-container, .leaflet-routing-error {
+  display: none !important;
+}
