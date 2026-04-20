@@ -21,6 +21,7 @@ function Navbar() {
         <Link to="/">Home</Link>
         <Link to="/about">About</Link>
         <Link to="/navigation">Map</Link>
+        <Link to="/emergency" style={{ color: "#d32f2f", fontWeight: "bold" }}>Emergency</Link>
         {!token ? (
           <>
             <Link to="/login">Login</Link>

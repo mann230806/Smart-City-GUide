@@ -7,6 +7,7 @@ import Signup from "./pages/Signup";
 import Explore from "./pages/Explore";
 import CityDashboard from "./pages/CityDashboard";
 import MapNavigation from "./pages/MapNavigation";
+import Emergency from "./pages/Emergency";
 
 // Simple Protected Route example if needed
 const ProtectedRoute = ({ children }) => {
@@ -28,6 +29,7 @@ function App() {
         <Route path="/explore/:category" element={<Explore />} />
         <Route path="/city/:cityName" element={<CityDashboard />} />
         <Route path="/navigation" element={<MapNavigation />} />
+        <Route path="/emergency" element={<Emergency />} />
       </Routes>
     </Router>
   );
